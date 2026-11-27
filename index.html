@@ -147,6 +147,7 @@ details.td summary::-webkit-details-marker { display: none; }
 .measure p { font-size: 15.5px; }
 
 .td .ind { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); background: var(--accent-soft); padding: 1px 8px; border-radius: 4px; margin-right: 6px; vertical-align: 1px; }
+.idea p + p { margin-top: 10px; }
 .idea .trade { margin-top: 10px; font-size: 15.5px; color: var(--muted); }
 .idea .trade b { color: var(--ink); }
 .td .cols p { font-size: 16.5px; }
@@ -506,26 +507,8 @@ footer { padding-block: 48px 40px; color: var(--muted); font-size: 14.5px; }
             </div>
             <div>
               <h4>How it works</h4>
-              <p>Meesho doesn't take a commission from sellers. It makes money from sellers paying for ads and from logistics. With no commission, sellers can price lower, and lower prices pull in shoppers who would never pay Amazon or Myntra prices. A lot of these orders are cash on delivery, because many first-time buyers don't trust paying upfront.</p>
+              <p>Meesho doesn't take a commission from sellers. It makes money from seller ads and logistics. With no commission, sellers can price lower, and low prices pull in shoppers who would never pay Amazon or Myntra prices. Most of these shoppers pay cash on delivery (COD). Many don't have a card, aren't comfortable with UPI for shopping, or simply don't trust paying before they see the product.</p>
             </div>
-          </div>
-          <div class="diagram">
-            <svg viewBox="0 0 620 248" role="img" aria-label="Cash on delivery flow. An order is shipped and attempted. If the buyer refuses, the parcel travels back to the seller, who loses shipping both ways.">
-              <defs><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="s-muted"/></marker></defs>
-              <g font-size="13" text-anchor="middle" font-weight="600">
-                <rect x="10" y="80" width="120" height="50" rx="10" class="s-surface" style="stroke:var(--line)"/><text x="70" y="102" class="s-ink">COD order</text><text x="70" y="119" class="s-muted" font-weight="400" font-size="12">₹299 kurti</text>
-                <rect x="170" y="80" width="120" height="50" rx="10" class="s-surface" style="stroke:var(--line)"/><text x="230" y="102" class="s-ink">Shipped</text><text x="230" y="119" class="s-muted" font-weight="400" font-size="12">seller pays</text>
-                <rect x="330" y="80" width="120" height="50" rx="10" class="s-surface" style="stroke:var(--line)"/><text x="390" y="102" class="s-ink">At the door</text><text x="390" y="119" class="s-muted" font-weight="400" font-size="12">pay or refuse?</text>
-                <rect x="490" y="16" width="120" height="50" rx="10" class="s-soft"/><text x="550" y="38" class="s-acc">Paid, kept</text><text x="550" y="55" class="s-muted" font-weight="400" font-size="12">everyone wins</text>
-                <rect x="490" y="146" width="120" height="50" rx="10" class="s-sun"/><text x="550" y="168" fill="#1a1a1a">Refused</text><text x="550" y="185" fill="#3a3a3a" font-weight="400" font-size="12">sent back (RTO)</text>
-              </g>
-              <g fill="none" stroke-width="1.6" style="stroke:var(--muted)" marker-end="url(#ar2)">
-                <path d="M130 105 H166"/><path d="M290 105 H326"/>
-                <path d="M450 96 C 470 80, 470 50, 486 44"/><path d="M450 114 C 470 130, 470 160, 486 168"/>
-                <path d="M490 196 C 300 230, 120 220, 70 134" stroke-dasharray="4 4"/>
-              </g>
-              <text x="310" y="242" font-size="12" text-anchor="middle" class="s-muted">Dashed line: the parcel goes back. Seller pays shipping both ways, and the product may come back damaged</text>
-            </svg>
           </div>
           <div class="cols">
             <div>
@@ -533,29 +516,50 @@ footer { padding-block: 48px 40px; color: var(--muted); font-size: 14.5px; }
               <ul>
                 <li>Zero commission is a strong reason for small sellers to list here first.</li>
                 <li>Prices are low enough to win shoppers who were never on other e-commerce apps.</li>
+                <li>COD lets anyone order, even without a card or any trust in online payment.</li>
                 <li>The feed feels like scrolling social media, which suits people who browse more than they search.</li>
               </ul>
             </div>
             <div>
               <h4>What's not</h4>
               <ul>
-                <li>Quality varies a lot. What arrives doesn't always match the photo, especially for size and fabric.</li>
-                <li>Cash on delivery means buyers can refuse at the door at no cost. The parcel then goes back to the seller (called RTO, return to origin), who pays shipping twice.</li>
-                <li>High returns and refusals eat into thin seller margins, which pushes sellers toward cheaper, lower-quality products.</li>
-                <li>Bad experiences make shoppers doubt the whole app, not just one seller.</li>
+                <li>COD makes ordering free of commitment. Buyers order on impulse, change their mind during the 5–7 day wait, or aren't home with cash, and then refuse at the door.</li>
+                <li>Reported figures from Meesho's IPO filing put COD delivery success at about 76%, against about 96% for prepaid. That means roughly 1 in 4 COD parcels comes back.</li>
+                <li>Every refused parcel is two trips that earned nothing. Meesho absorbs most of that shipping, and the seller's stock is stuck in transit for two to three weeks.</li>
+                <li>Pushing buyers to prepay doesn't work here. The reason they chose COD is that paying online is the hard part.</li>
               </ul>
             </div>
           </div>
+          <div class="diagram">
+            <svg viewBox="0 0 700 256" role="img" aria-label="COD order flow with a new confirmation step before dispatch. Orders cancelled at confirmation never ship. Fewer parcels are refused at the door.">
+              <defs><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="s-muted"/></marker></defs>
+              <g font-size="13" text-anchor="middle" font-weight="600">
+                <rect x="10" y="60" width="110" height="54" rx="10" class="s-surface" style="stroke:var(--line)"/><text x="65" y="83" class="s-ink">COD order</text><text x="65" y="101" class="s-muted" font-weight="400" font-size="12">₹299 kurti</text>
+                <rect x="150" y="54" width="150" height="66" rx="10" class="s-soft" style="stroke:var(--accent)" stroke-width="1.5"/><text x="225" y="78" class="s-acc">Confirm by WhatsApp</text><text x="225" y="95" class="s-acc">or voice call</text><text x="225" y="111" class="s-muted" font-weight="400" font-size="11.5">new step, before dispatch</text>
+                <rect x="330" y="60" width="100" height="54" rx="10" class="s-surface" style="stroke:var(--line)"/><text x="380" y="83" class="s-ink">Shipped</text><text x="380" y="101" class="s-muted" font-weight="400" font-size="12">5–7 days</text>
+                <rect x="460" y="60" width="110" height="54" rx="10" class="s-surface" style="stroke:var(--line)"/><text x="515" y="83" class="s-ink">At the door</text><text x="515" y="101" class="s-muted" font-weight="400" font-size="12">"keep ₹299 ready"</text>
+                <rect x="595" y="60" width="95" height="54" rx="10" class="s-soft"/><text x="642" y="83" class="s-acc">Kept</text><text x="642" y="101" class="s-muted" font-weight="400" font-size="12">more of these</text>
+                <rect x="150" y="164" width="150" height="54" rx="10" class="s-surface" style="stroke:var(--line)"/><text x="225" y="187" class="s-ink">Cancelled early</text><text x="225" y="205" class="s-muted" font-weight="400" font-size="12">nothing shipped, no loss</text>
+                <rect x="460" y="164" width="110" height="54" rx="10" class="s-sun"/><text x="515" y="187" fill="#1a1a1a">Refused (RTO)</text><text x="515" y="205" fill="#3a3a3a" font-weight="400" font-size="12">fewer of these</text>
+              </g>
+              <g fill="none" stroke-width="1.6" style="stroke:var(--muted)" marker-end="url(#ar2)">
+                <path d="M120 87 H146"/><path d="M300 87 H326"/><path d="M430 87 H456"/><path d="M570 87 H591"/>
+                <path d="M225 120 V160"/><path d="M515 114 V160"/>
+              </g>
+              <text x="350" y="246" font-size="12" text-anchor="middle" class="s-muted">The goal is to catch the "I don't want it anymore" orders before they ship, not at the door</text>
+            </svg>
+          </div>
           <div class="idea">
             <span class="tag">What I'd build</span>
-            <h4>"Reserve with ₹19" for cash on delivery</h4>
-            <p>At checkout, COD buyers can pay a small token amount online (say ₹19) to reserve the order, which gets knocked off the final price. In return they get something they value: a small discount, faster dispatch, or free returns. Buyers who pay the token are much less likely to refuse at the door. Plain COD stays available, so nobody is locked out. Real buyer photos on product pages, especially for clothing, would sit alongside this to reduce "this isn't what I ordered" returns.</p>
-            <p class="trade"><b>Trade-off:</b> Any step at checkout loses some orders. The bet is that the orders lost are mostly the ones that would have been refused anyway.</p>
+            <h4>Confirm before dispatch</h4>
+            <p>A few hours after a COD order, the buyer gets a WhatsApp message (or an automated voice call in their language, for people who don't read messages) with three buttons: <i>Confirm</i>, <i>Cancel</i> or <i>Change address</i>. The seller only ships confirmed orders. Someone who ordered on impulse at midnight can cancel in one tap instead of refusing at the door a week later. On delivery day, a second message says "Arriving today, ₹299 to pay", so cash is ready.</p>
+            <p>The buyer still pays nothing online. It just turns a silent refusal into an early cancel, which costs almost nothing.</p>
+            <p class="trade"><b>Trade-off:</b> Some genuine buyers won't reply, and those orders could get stuck. So I'd only ask first-time buyers and those with past refusals. Buyers with a clean history skip the step entirely, and anyone who doesn't reply gets one voice call before the order is cancelled.</p>
           </div>
           <div class="measure">
-            <div><b>Main metric</b><p>Share of COD orders that get delivered and kept</p></div>
-            <div><b>Is it working?</b><p>RTO rate for sellers, share of buyers choosing the token option</p></div>
-            <div><b>Watch out for</b><p>Checkout conversion, orders from first-time buyers, seller earnings</p></div>
+            <div><b>Main metric</b><p>Share of shipped COD orders that are delivered and kept</p></div>
+            <div><b>Is it working?</b><p>RTO rate, shipping cost wasted per 100 orders, share of cancellations that happen before dispatch</p></div>
+            <div><b>Watch out for</b><p>Genuine orders lost to no-reply, dispatch delays, orders from first-time buyers</p></div>
           </div>
         </div>
       </details>
@@ -576,28 +580,13 @@ footer { padding-block: 48px 40px; color: var(--muted); font-size: 14.5px; }
               <h4>Who uses it</h4>
               <ul>
                 <li>Young earners and first-time savers who feel investing is complicated or only for people with lots of money.</li>
-                <li>Families who already trust gold as a way to save, but buy it in big chunks once or twice a year.</li>
+                <li>Families who already trust gold as a way to save, but usually buy it in big chunks once or twice a year.</li>
               </ul>
             </div>
             <div>
               <h4>How it works</h4>
-              <p>You set a daily amount, as low as ₹10, and Jar uses UPI AutoPay to buy digital gold for you every day. It can also round up your spends and save the change. You don't make a decision each day, which is the whole point: saving happens by default, in an asset Indian households already trust.</p>
+              <p>You pick a daily, weekly or monthly amount, starting at ₹10 a day, and Jar uses UPI AutoPay to buy 24K digital gold for you. It can also round up your UPI spends and save the change. When you want, you can sell the gold back to your bank account or get it delivered as a gold coin. Saving happens by default, in something Indian households already trust.</p>
             </div>
-          </div>
-          <div class="diagram">
-            <svg viewBox="0 0 620 200" role="img" aria-label="Ten rupees a day becomes three hundred rupees a month and three thousand six hundred and fifty rupees a year">
-              <g text-anchor="middle">
-                <circle cx="90" cy="90" r="34" class="s-soft"/>
-                <text x="90" y="88" font-size="17" font-weight="800" class="s-acc">₹10</text><text x="90" y="105" font-size="12" class="s-muted">a day</text>
-                <circle cx="290" cy="90" r="52" class="s-soft"/>
-                <text x="290" y="88" font-size="21" font-weight="800" class="s-acc">₹300</text><text x="290" y="107" font-size="12" class="s-muted">a month</text>
-                <circle cx="510" cy="90" r="74" class="s-sun"/>
-                <text x="510" y="90" font-size="26" font-weight="800" fill="#1a1a1a">₹3,650</text><text x="510" y="111" font-size="13" fill="#3a3a3a">a year</text>
-              </g>
-              <g font-size="22" class="s-muted" text-anchor="middle"><text x="182" y="98">→</text><text x="392" y="98">→</text></g>
-              <text x="310" y="190" font-size="12" text-anchor="middle" class="s-muted">Without having to decide anything after day one</text>
-            </svg>
-            <p class="note">Simple maths, before gold price changes and the 3% GST charged on gold purchases.</p>
           </div>
           <div class="cols">
             <div>
@@ -606,28 +595,44 @@ footer { padding-block: 48px 40px; color: var(--muted); font-size: 14.5px; }
                 <li>₹10 a day feels like nothing, so starting is easy.</li>
                 <li>Autopay removes the daily willpower part of saving.</li>
                 <li>Gold needs no explaining in India. Nobody has to learn what a mutual fund is first.</li>
+                <li>Coin delivery makes the savings feel real, not just a number in an app.</li>
               </ul>
             </div>
             <div>
               <h4>What's not</h4>
               <ul>
-                <li>Digital gold isn't regulated by SEBI or RBI the way mutual funds or bank deposits are, which users rarely realise.</li>
-                <li>The buy-sell price gap and 3% GST mean that small, short-term savings can lose value if you withdraw soon.</li>
-                <li>There's no goal. Savings with no purpose are easy to pull out the first time money is tight, and easy to pause.</li>
-                <li>Once the novelty wears off, many people stop opening the app at all, even if autopay keeps running.</li>
+                <li>A fixed daily amount ignores how most people get paid. There's money in the first week after salary and very little in the last.</li>
+                <li>At month-end, debits fail on a low balance, or people cancel autopay because the daily cut feels heavy. Once cancelled, few come back.</li>
+                <li>Cancel is an all-or-nothing choice. There's no easy middle ground like "save less for now" or "skip this week".</li>
+                <li>Digital gold isn't regulated by SEBI or RBI, and the buy-sell gap plus 3% GST means short-term savings can lose value. Most users don't realise this.</li>
               </ul>
             </div>
           </div>
+          <div class="diagram">
+            <svg viewBox="0 0 640 256" role="img" aria-label="Illustration of one month. A fixed 15 rupees a day saves 450 rupees, but debits may fail in the last days. A payday-aware plan saves 25 rupees a day for 10 days, 12 for the next 10, and 10 for the last 10, which adds up to 470 rupees.">
+              <text x="0" y="52" font-size="13" font-weight="700" class="s-ink">Fixed ₹15 a day</text>
+              <text x="0" y="70" font-size="12" class="s-muted">₹450 a month,</text>
+              <text x="0" y="85" font-size="12" class="s-muted">if nothing fails</text>
+              <g><rect x="150" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="165" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="180" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="195" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="210" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="225" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="240" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="255" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="270" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="285" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="300" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="315" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="330" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="345" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="360" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="375" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="390" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="405" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="420" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="435" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="450" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="465" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="480" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="495" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="510" y="65" width="11" height="45" rx="2" class="s-muted" opacity="0.55"/><rect x="525" y="65" width="11" height="45" rx="2" fill="none" stroke-width="1.3" stroke-dasharray="3 2" style="stroke:var(--muted)"/><rect x="540" y="65" width="11" height="45" rx="2" fill="none" stroke-width="1.3" stroke-dasharray="3 2" style="stroke:var(--muted)"/><rect x="555" y="65" width="11" height="45" rx="2" fill="none" stroke-width="1.3" stroke-dasharray="3 2" style="stroke:var(--muted)"/><rect x="570" y="65" width="11" height="45" rx="2" fill="none" stroke-width="1.3" stroke-dasharray="3 2" style="stroke:var(--muted)"/><rect x="585" y="65" width="11" height="45" rx="2" fill="none" stroke-width="1.3" stroke-dasharray="3 2" style="stroke:var(--muted)"/></g>
+              <text x="0" y="160" font-size="13" font-weight="700" class="s-ink">Payday-aware</text>
+              <text x="0" y="178" font-size="12" class="s-muted">₹470 a month,</text>
+              <text x="0" y="193" font-size="12" class="s-muted">lighter at month-end</text>
+              <g><rect x="150" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="165" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="180" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="195" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="210" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="225" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="240" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="255" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="270" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="285" y="137" width="11" height="75" rx="2" class="s-acc"/><rect x="300" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="315" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="330" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="345" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="360" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="375" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="390" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="405" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="420" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="435" y="176" width="11" height="36" rx="2" class="s-acc"/><rect x="450" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="465" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="480" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="495" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="510" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="525" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="540" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="555" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="570" y="182" width="11" height="30" rx="2" class="s-acc"/><rect x="585" y="182" width="11" height="30" rx="2" class="s-acc"/></g>
+              <g font-size="11.5" class="s-muted"><text x="150" y="226">Day 1 (payday)</text><text x="600" y="226" text-anchor="end">Day 30</text></g>
+              <text x="0" y="250" font-size="12" class="s-muted">Hollow bars: month-end days when a low balance makes a failed debit or a cancellation more likely.</text>
+            </svg>
+            <p class="note">Illustration with made-up amounts, not Jar's data.</p>
+          </div>
           <div class="idea">
             <span class="tag">What I'd build</span>
-            <h4>Savings goals with a real-world finish</h4>
-            <p>Let users save toward something specific: Diwali shopping, a sister's wedding gift, a gold coin for Akshaya Tritiya. Each goal shows a progress bar, a target date, and the option to get the goal as physical gold at the end. When someone tries to withdraw early, show what they'd lose on the spread and how close they are to the goal. Show the costs clearly up front too, so trust holds when people find out.</p>
-            <p class="trade"><b>Trade-off:</b> Being upfront about GST and the spread may scare off a few new users. I think that's better than users discovering it later and leaving with a bad taste.</p>
+            <h4>Payday-aware saving</h4>
+            <p>Ask users one question at setup: "When do you usually get paid?" Then shape the plan around it. Save more in the week after payday and drop to the ₹10 minimum in the last week, so the monthly total stays the same or goes up. A UPI AutoPay mandate already allows a variable amount up to a set limit, so this fits within how autopay works today. When someone taps cancel, offer "Pause for 2 weeks" or "Switch to ₹10 a day" first, so a tight month doesn't end their saving for good.</p>
+            <p class="trade"><b>Trade-off:</b> Uneven debits are harder to explain than "₹15 every day", and a big first-week debit might surprise people. I'd show the month's plan up front in a simple calendar and notify before the larger debits.</p>
           </div>
           <div class="measure">
             <div><b>Main metric</b><p>Users still saving 6 months after they started</p></div>
-            <div><b>Is it working?</b><p>Share of savers with a goal, goals completed, early withdrawals</p></div>
-            <div><b>Watch out for</b><p>Sign-up conversion, autopay cancellations, complaints about charges</p></div>
+            <div><b>Is it working?</b><p>Autopay cancellations, failed debits in the last week of the month, pauses that resume</p></div>
+            <div><b>Watch out for</b><p>Total saved per user per month, complaints about debit amounts</p></div>
           </div>
         </div>
       </details>
@@ -638,7 +643,7 @@ footer { padding-block: 48px 40px; color: var(--muted); font-size: 14.5px; }
           <span class="badge" style="background:#1d7f86" aria-hidden="true">Px</span>
           <div>
             <h3>Perplexity in India</h3>
-            <p class="one"><span class="ind">Consumer AI</span> An AI answer engine with sources, handed to millions of Airtel users for free.</p>
+            <p class="one"><span class="ind">Consumer AI</span> An AI answer engine with sources, given free to Airtel users for a year. Now that year is running out.</p>
           </div>
           <span class="arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
         </summary>
@@ -648,58 +653,57 @@ footer { padding-block: 48px 40px; color: var(--muted); font-size: 14.5px; }
               <h4>Who uses it</h4>
               <ul>
                 <li>Students and young professionals who want a direct answer instead of ten blue links.</li>
-                <li>Airtel customers who got a free year of Perplexity Pro through the Airtel Thanks app, many of whom had never used an AI tool.</li>
+                <li>Airtel customers who claimed a free year of Perplexity Pro between July 2025 and January 2026, many of whom had never paid for an AI tool.</li>
               </ul>
             </div>
             <div>
               <h4>How it works</h4>
-              <p>You ask a question, and Perplexity searches the web, writes one answer, and shows the sources it used. That's the difference from a plain chatbot: you can check where each claim came from. In India, its big move was distribution. Instead of fighting Google for downloads, it partnered with a telecom company and reached a huge user base in one step.</p>
+              <p>You ask a question, and Perplexity searches the web, writes one answer, and shows the sources it used, so you can check where each claim came from. In India, its big move was distribution. Instead of fighting Google for downloads, it partnered with Airtel and reached millions of users at once. Those free years end between July 2026 and January 2027. After that, Pro is billed in US dollars, around $17–20 a month.</p>
             </div>
-          </div>
-          <div class="diagram">
-            <svg viewBox="0 0 620 210" role="img" aria-label="Illustrative funnel: Airtel users who can claim Pro, users who activate it, users who use it every week, users who pay after the free year. The gap between activating and weekly use is where the work is.">
-              <g font-size="13" font-weight="600">
-                <rect x="20" y="16" width="560" height="34" rx="6" class="s-soft"/><text x="34" y="38" class="s-ink">Airtel users who can claim free Pro</text>
-                <rect x="20" y="60" width="380" height="34" rx="6" class="s-soft"/><text x="34" y="82" class="s-ink">Activated it</text>
-                <rect x="20" y="104" width="190" height="34" rx="6" class="s-acc"/><text x="34" y="126" class="s-surface">Use it every week</text>
-                <rect x="20" y="148" width="80" height="34" rx="6" class="s-sun"/><text x="112" y="170" class="s-ink">Pay after the free year</text>
-              </g>
-              <path d="M420 77 C 470 77, 470 121, 230 121" fill="none" stroke-width="1.5" stroke-dasharray="4 4" style="stroke:var(--muted)"/>
-              <text x="470" y="104" font-size="12" class="s-muted">The real job:</text>
-              <text x="470" y="119" font-size="12" class="s-muted">turning a free gift</text>
-              <text x="470" y="134" font-size="12" class="s-muted">into a habit</text>
-            </svg>
-            <p class="note">Bar widths are an illustration of the shape, not real numbers.</p>
           </div>
           <div class="cols">
             <div>
               <h4>What's working</h4>
               <ul>
                 <li>Answers come with sources, which makes them easier to trust than a chatbot that just sounds confident.</li>
-                <li>The Airtel deal got it to scale in India far faster than ads ever could.</li>
-                <li>Pro gives access to several top AI models in one app, which is good value if you'd use it.</li>
+                <li>The Airtel deal got it to scale in India far faster than ads could.</li>
+                <li>A year of free use gave people time to build a habit.</li>
               </ul>
             </div>
             <div>
               <h4>What's not</h4>
               <ul>
-                <li>A free gift doesn't build a habit. Plenty of people activate it, try a few questions, and drift back to Google or ChatGPT.</li>
-                <li>Most first-time users don't know what to ask it. A blank search box doesn't teach you anything.</li>
-                <li>It still feels English-first, while a lot of India searches in Hindi and other languages, often by voice.</li>
-                <li>When the free year ends, people who never built a habit won't pay.</li>
+                <li>The price after the free year is set for US wallets. $17–20 a month is more than many Indian users pay for their phone plan and OTT apps combined.</li>
+                <li>It's billed in dollars, so you need an international card and pay a forex fee. Most Airtel users don't have that set up.</li>
+                <li>So the year ends with a cliff: pay a US price, or drop to the free plan. Most people will drop.</li>
+                <li>Free AI tools from Google, OpenAI and others keep getting better, which makes paying even harder to justify.</li>
               </ul>
             </div>
           </div>
+          <div class="diagram">
+            <svg viewBox="0 0 620 210" role="img" aria-label="Illustrative funnel: Airtel users who claimed free Pro, users who use it every week, users who will pay 17 to 20 dollars a month after the free year. The drop at the last step is the problem.">
+              <g font-size="13" font-weight="600">
+                <rect x="20" y="16" width="560" height="34" rx="6" class="s-soft"/><text x="34" y="38" class="s-ink">Airtel users who claimed free Pro</text>
+                <rect x="20" y="62" width="300" height="34" rx="6" class="s-acc"/><text x="34" y="84" class="s-surface">Use it every week</text>
+                <rect x="20" y="108" width="50" height="34" rx="6" class="s-sun"/><text x="82" y="130" class="s-ink">Pay $17–20/month after the free year</text>
+              </g>
+              <path d="M330 79 C 420 79, 440 125, 360 125" fill="none" stroke-width="1.5" stroke-dasharray="4 4" style="stroke:var(--muted)"/>
+              <text x="440" y="84" font-size="12" class="s-muted">Weekly users who like it</text>
+              <text x="440" y="99" font-size="12" class="s-muted">but won't pay a US price</text>
+              <text x="20" y="176" font-size="12.5" class="s-ink" font-weight="600">The opportunity: the weekly users who drop off only because of price and payment method.</text>
+              <text x="20" y="196" font-size="12" class="s-muted">Bar widths show the shape of the problem, not real numbers.</text>
+            </svg>
+          </div>
           <div class="idea">
             <span class="tag">What I'd build</span>
-            <h4>Start from Indian daily jobs, not a blank box</h4>
-            <p>For new Airtel users, open with three cards built around things people already do every week: "Compare two phones before you buy", "Explain today's news in Hindi", "Help me prepare for my exam or interview". Each one starts a guided flow with voice input in the user's language. Then a weekly nudge brings people back with a question related to what they asked before. The goal is for every user to find one reason to come back before the free year ends.</p>
-            <p class="trade"><b>Trade-off:</b> Guided flows make the product feel narrower to power users. I'd show them only to new and inactive users, and keep the plain search box for everyone else.</p>
+            <h4>Perplexity as an Airtel recharge pack</h4>
+            <p>Before the free year ends, offer an India plan sold inside Airtel recharges, priced in rupees like the OTT packs telcos already bundle. It comes with sensible limits, for example a set number of Pro searches a day, to keep model costs in check. Users pay through the recharge they already do every month, with UPI and no international card. Airtel shows it at the moment people recharge, and Perplexity keeps the users it spent a year acquiring.</p>
+            <p class="trade"><b>Trade-off:</b> Each user brings in much less money, Airtel takes a share, and some people who would have paid full price might move to the cheaper pack. I'd make the pack noticeably limited compared with full Pro, and only offer it to Indian users whose free year is ending.</p>
           </div>
           <div class="measure">
-            <div><b>Main metric</b><p>Airtel-activated users still asking questions weekly after 8 weeks</p></div>
-            <div><b>Is it working?</b><p>Questions per user per week, non-English and voice usage</p></div>
-            <div><b>Watch out for</b><p>Answer quality ratings, cost per query, paid conversion at month 12</p></div>
+            <div><b>Main metric</b><p>Share of weekly active Airtel users who keep paying after their free year</p></div>
+            <div><b>Is it working?</b><p>Pack take-up at renewal, weekly use among paying users after 3 months</p></div>
+            <div><b>Watch out for</b><p>Model cost per user against pack price, people moving down from full Pro</p></div>
           </div>
         </div>
       </details>
